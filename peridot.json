@@ -1,0 +1,18 @@
+[
+  {
+    "datetime": 1796548064,
+    "files": [
+      {
+        "filename": "PenguinOS-celerity-20261206-gms-peridot.zip",
+        "os_patch_level": "2026-11-05",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:4908:253390,payload.bin:4908:4065009515,payload_properties.txt:4065014481:156,apex_info.pb:2305:1509,care_map.pb:3861:1000,metadata:69:691,metadata.pb:828:1429",
+        "sha256": "c51aec63c18ebc0e9721926c97836560d77e6794abf1aca77527a950b8f22209",
+        "size": 4065017835,
+        "url": "https://sourceforge.net/projects/yukiverse/files/Penguin/Peridot/PenguinOS-celerity-20261206-gms-peridot.zip/download"
+      }
+    ],
+    "type": "stable",
+    "version": "celerity"
+  }
+]

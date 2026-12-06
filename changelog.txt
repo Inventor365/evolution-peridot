@@ -1,0 +1,15 @@
+# PENGUINOS - RELEASE CHANGELOG (PERIDOT)
+**Celerity for POCO F6 (peridot) — December 6, 2026**
+
+### 1. ROM & System Highlights
+- Synced with PenguinOS Celerity upstream (Android 17 / SDK 37, Security Patch 2026-11-05).
+- Moments, Universal search, ThemePicker lock screen gallery, custom clocks, App Library, Outdoor mode, Folders, Wallpaper carousel, Pulse, and animations.
+- HarmonyOS-inspired Quick Settings, MyUI volume panel, Quick Settings slider icons, COS panel motion, and Dynamic Island improvements.
+- Per-app HDR playback control with automatic app refresh on mode changes.
+
+### 2. Device & Performance (Peridot)
+- Tuned EAS, CPU energy model, SurfaceFlinger frame pacing (120 Hz), and audio-app cpuset scheduling.
+- Reworked Power Profiles & AUTO automation with idle fallback from Gaming/Performance and screen-off low-power thermal scenes.
+- Yuki Charging & Battery Care with firmware-backed bypass charging and improved thermal behavior.
+- Fixed Dolby AC4 audio codec playback and Xiaomi haptics primitive tuning.
+- Updated Updater with 1DM/IDM segmented by-parts downloads, SourceForge regional mirror selection, strict ZIP64 payload location, SPL mismatch protection, and local/OTA verification reporting.
