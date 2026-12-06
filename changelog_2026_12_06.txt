@@ -1,0 +1,16 @@
+Neoteric OS 5.0 - Peridot (2026-12-06)
+
+ROM & System:
+- Updated to Neoteric OS 5.0 (Android 17 / CLO base)
+- Included Pixel Launcher and PixelLauncherEnhanced alongside Neoteric Launcher
+- Added LMOFreeform and LMOFreeformSidebar
+- Enabled vendor.lineage.health V2 charging control interface
+- Enabled compositor window blur and A2DP offload user codec selection
+
+Device & Hardware (peridot):
+- Integrated Yuki Charging Service with firmware-backed bypass charging, Night Charging, and PPS fast-charging fixes
+- Added Power Profiles & AUTO dynamic tuning with Performance tuning screen and native SystemUI QS tiles
+- Ported ADPF WALT/GPU/fling boosts and FOD/camera perflock bridge
+- Integrated AndromedaHaptics and Xiaomi Dolby Atmos tuning
+- Enabled 5G NSA+SA CarrierConfig and visible 5G network mode toggle globally
+- Configured SurfaceFlinger 120 Hz frame pacing and resolved user-build SELinux denials
