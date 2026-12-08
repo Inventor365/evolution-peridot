@@ -1,48 +1,43 @@
-# LUNARIS ROM — RELEASE CHANGELOG (PERIDOT)
-**Changes upto November 11th, 2026**
+Lunaris ROM v3.14 - Peridot Changelog (December 8, 2026)
 
-### 1. Hardware
-**Dolby**
-- Added per-mode Volume Leveler strength control (0–10).
+========================================
+NON-SOURCE CHANGES
+========================================
 
-### 2. DT
+* Updated kernel to Andromeda-v7 (Linux LTS 6.1.182 + Nov 2026 security patches)
+* Fixed deep-sleep reboot issues and improved crash log preservation
+* Updated BakaSU (KernelSU) & SUSFS v2.4.0 with improved hiding support
+* Improved WALT CPU efficiency and overall memory/runtime performance
+* Fixed Goodix touchscreen missed taps, GPU QoS frequency resets, and camera flash handling
+* Reduced noisy kernel driver logs and improved overall system stability
+* Added Performance Tuning settings (efficient gaming, clock caps, scheduler & thermal toggles)
+* Tuned efficient gaming and touch boosts to reduce heat and fix lobby stutter
+* Improved UI fluidity, CPU scheduling and 120 Hz frame pacing
+* Updated gaming thermal profiles for cooler sustained performance and added standard-limit options
+* Upgraded Yuki Charging: improved PD/PPS adapter detection, smoother bypass gaming, and Battery Care fixes
+* Updated Dolby Atmos.
+* Updated AndromedaHaptics (v2) with Battery Saver controls, refreshed UI, and calibrated tuning
+* Fixed ViPER4Android global mode compatibility and trimmed background vendor log spam
+* Added QuickSwitch Pixel Launcher support, light-mode default with new wallpaper, and updated MIUI Camera icons
+* Updated ReVanced YouTube & YT Music to release 20221133
 
-**Power, Performance & AUTO**
-- Refined AUTO app classification with CPU usage validation and dynamic game detection across various engines.
-- Improved screen-off power management.
-- Reworked Gaming and Performance profile handling with automatic fallback to AUTO after configurable idle timeouts.
-- Introduced improved game performance scaling based on measured CPU/GPU load.
-- Reworked Battery and Balanced profiles with improved screen-off power management.
-- Optimized VoIP, screen sharing and audio playback power handling.
-- Added AUTO state reporting, persistent status notification controls and improved profile transitions.
-- Refined CPU/GPU frequency limits, WALT tuning, DDR bandwidth prioritization and foreground CPU scheduling.
+========================================
+SOURCE CHANGES
+========================================
 
-**Yuki Charging & Battery Care**
-- Introduced firmware-backed bypass charging with automatic monitoring and fallback handling.
-- Added Night Charging with a dedicated Quick Settings tile.
-- Introduced bypass-backed Charge Limit (70–95%) with improved charge isolation and limit enforcement.
-- Reworked charging current management for PD, PPS, USB and Superfast charging modes.
-- Added consistent temperature throttling across charging modes, including stricter thermal protection.
-- Improved charging stability, SOC reporting and cable-connected boot handling.
-- Integrated Night Charging status and charging controls into the system UI.
+[Custom Additions]
+* Added built-in Hide Applist manager in Singularity with Material 3 Expressive UI and presets. Credits to https://github.com/frknkrc44/HMA-OSS
+* Improved Play Integrity certification reliability and sped up Canary fingerprint fetching
+* Integrated rootless PixelLauncherEnhanced v2.1.4 with QuickSwitch Pixel Launcher support. Credits to https://github.com/Mahmud0808/PixelLauncherEnhanced
+* Added native Power Profile and Yuki Charging Quick Settings tiles with animated panels
+* Added default ClockMaker lock screen preset, light-mode default, and themed Settings icon
+* Fixed FOD unlock flicker, OptimizationEngine UI lag, launcher DB downgrade crashes, and first-boot Wi-Fi crashes
 
-**Audio, Haptics, Sensors & Device**
-- Integrated AndromedaHaptics.
-- Improved low-latency audio scheduling to reduce speaker crackling and audio underruns in games.
-- Added Duck Remote Key Provisioning (RKP) HAL support.
-- Optimized sensor notification handling and fixed AOD-related memory leaks.
-- Reduced unnecessary vendor audio, sensor and graphics logging.
-- Improved USB configuration persistence while restoring ADB and wireless debugging.
-- Updated device permissions and wakeup source labeling.
-- Refined default application packaging and removed obsolete KProfiles components.
-
-### 3. kernel
-
-**Kernel — SM8635**
-- Improved bypass charging and charge-limit handling, reducing unnecessary thermal polling and battery reporting inconsistencies.
-- Optimized WALT frequency selection for improved CPU efficiency.
-- Fixed haptic effects, primitive composition and input latency.
-- Updated ReSukiSU/BakaSU and SUSFS components with SELinux and compatibility fixes.
-- Merged upstream LineageOS kernel updates, including Linux 6.1.176 and Qualcomm platform fixes.
-- Restored stock voltage and DDR bandwidth configurations at lower GPU frequencies to improve everyday efficiency.
-- Fixed Wi-Fi roaming synchronization handling to prevent completed network handoffs from being incorrectly aborted.
+[Lunaris ROM v3.14 Updates]
+* Bumped Lunaris ROM to v3.14 with December 2026 Android Security Patch (2026-12-01)
+* Redesigned DynamicBar (OneUI media card, ColorOS pills, liquid island HUNs, Telegram call chips, BT battery)
+* Expanded LockStyles & ClockMaker (AOD editor, Liquid Glass widgets, depth/dynamic clocks, 3D tilt, carousel presets)
+* Added EdgeGo gesture, Adaptive Playback, custom ring/notification volume steps, and new screen-off animations
+* Added XAPK/APKM/APKS bundle installer, Play Store detach, Swift Backup import/export, and PowerInsight M3 redesign
+* Upgraded Launcher3 (stacked widgets, RisingOS widgets, custom icon/folder shapes) and updated GameSpace, LMOFreeform & Dialer
+* Added opt-in Vulkan composition, per-app hybrid rendering, SBC HD audio, WebView 158, and ART/Bionic/Skia/LMKD optimizations
