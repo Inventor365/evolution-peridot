@@ -1,0 +1,31 @@
+{
+    "response": [
+        {
+            "maintainer": "Yuki",
+            "oem": "Xiaomi",
+            "device": "peridot",
+            "filename": "ResurrectedRemix-20261208-UNOFFICIAL-peridot.zip",
+            "download": "https://sourceforge.net/projects/yukiverse/files/rr/peridot/ResurrectedRemix-20261208-UNOFFICIAL-peridot.zip/download",
+            "timestamp": 1796723276,
+            "md5": "5c1bd24108cb14ca83e72478735c085b",
+            "sha256": "e3abc5c916b2201ae145998d62640c02508d4a90f65ffdf7a5bd52ede95cc0e5",
+            "size": 4143852681,
+            "version": "24.0",
+            "buildtype": "UNOFFICIAL",
+            "buildvariant": "gapps",
+            "os_sdk_level": 37,
+            "os_patch_level": "2026-11-01",
+            "forum": "",
+            "gapps": "",
+            "firmware": "https://xmfirmwareupdater.com/archive/firmware/peridot/",
+            "modem": "",
+            "bootloader": "",
+            "recovery": "https://sourceforge.net/projects/ghosuto/files/Peridot/recovery/recovery.img/download",
+            "paypal": "https://paypal.me/okaythisissomethingnew",
+            "telegram": "https://t.me/+aVq_TSmHq0FhY2Y1",
+            "dt": "",
+            "common-dt": "",
+            "kernel": ""
+        }
+    ]
+}

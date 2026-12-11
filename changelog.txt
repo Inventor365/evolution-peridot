@@ -1,0 +1,16 @@
+Resurrected Remix 24.0 (Android 17) - Peridot Changelog (December 8, 2026)
+
+ROM & System:
+- Built on ResurrectedRemixOS 17 (rr-24.0 / Android 17 / SDK 37, Security Patch 2026-11-01)
+- Added Remixer customization suite with RR Island v2, Depth wallpaper studio, AOD MinMode, custom clock faces, Looks, and Workbench
+- Integrated ROM-native Hide Applist (HMA-OSS v95 parity), hardware-first Keystore2 attestation, fast PIF canary fetch, and Play Store certification fixes
+- Included QuickSwitch Pixel Launcher support, GameSpace, LMOFreeform, OmniJaws, and ReVanced update blocking
+- Added per-UID FUSE-BPF Android/data directory isolation and Android 17 SELinux compatibility updates
+
+Device & Hardware (peridot):
+- Brought up device/xiaomi/peridot for ResurrectedRemixOS 17 (rr-24.0) with RR RKP v1 HAL and xz OTA packaging
+- Updated kernel to Andromeda-v7 (Linux 6.1.182) with WALT CPU efficiency tuning, GPU QoS max-frequency fix, and Clang 22 build fixes
+- Added Power Profiles, Performance Tuning screen, Yuki Charging Service (firmware-backed bypass charging, Night Charging, PD/PPS fixes), and native SystemUI QS tiles
+- Integrated AndromedaHaptics v3 with per-usage drive levels and Xiaomi Dolby Atmos Material 3 Expressive redesign
+- Configured SurfaceFlinger 120 Hz frame pacing (10.5 ms), audio/sensor log cleanup, and Android 17 WFD prebuilt dependencies
+- Configured Resurrected Remix Updater targeting Inventor365/evolution-peridot (rr-24.0) with Material 3 Expressive UI, 8-connection 1DM/IDM CRC32 parallel downloads, and regional SourceForge mirror selection
