@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1797147724,
+    "datetime": 1797151236,
     "files": [
       {
-        "filename": "PixelOS_peridot-17.0-20261213-0742.zip",
+        "filename": "PixelOS_peridot-17.0-20261213-0840.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "4b3e52c40205e80a060fe1fdc7a6086c5f59ba32fb4654abdccc253298e5eaaa",
-        "size": 3832021209,
-        "url": "https://sourceforge.net/projects/yukiverse/files/pixelos/peridot/PixelOS_peridot-17.0-20261213-0742.zip/download",
-        "ota_property_files": "payload_metadata.bin:4926:220821,payload.bin:4926:3832012871,payload_properties.txt:3832017855:156,apex_info.pb:2295:1543,care_map.pb:3885:994,metadata:69:689,metadata.pb:826:1421                        "
+        "sha256": "c5d5e6ae20fb36388556966e6bd961056596af6b9e733efbbe5fd00e819b703b",
+        "size": 3833919537,
+        "url": "https://sourceforge.net/projects/yukiverse/files/pixelos/peridot/PixelOS_peridot-17.0-20261213-0840.zip/download",
+        "ota_property_files": "payload_metadata.bin:4926:220989,payload.bin:4926:3833911199,payload_properties.txt:3833916183:156,apex_info.pb:2295:1543,care_map.pb:3885:994,metadata:69:689,metadata.pb:826:1421                        "
       }
     ],
     "type": "ci",
