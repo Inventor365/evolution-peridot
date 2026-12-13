@@ -1,0 +1,30 @@
+PixelOS 17.0 - Peridot Changelog (December 13, 2026)
+
+========================================
+DEVICE & KERNEL CHANGES
+========================================
+
+* Kernel: Andromeda-v7 (Linux LTS 6.1.182 + security patches) with BakaSU (KernelSU) & SUSFS hiding support
+* Tuned AUTO power profile with light-use ceilings, cooler video/casual gaming, and updated Android 17 SurfaceFlinger integration
+* Upgraded Yuki Charging Service with improved PD/PPS adapter detection, smoother bypass gaming, Night Charging, and Battery Care
+* Added native Power Profile and Yuki Charging Quick Settings tiles with animated Material 3 panels (plus Night Charging & Bypass switches)
+* Updated lockscreen charging stats with live current/wattage/voltage/temperature readout and current-based charging tiers
+* Enabled full LHDCv5 Bluetooth audio support (including 176.4/192 kHz software PCM and A2DP codec-switch route recovery)
+* Fixed Dolby Codec2 HIDL CFI crashes and Bluetooth audio policy codec handling
+* Enabled hardware window blur properties on Peridot (ro.launcher.blur.appLaunch=1)
+* Kept mobile data down while on Wi-Fi and updated AndromedaHaptics v3, Dolby Atmos, ViPER4AndroidFX, MIUI Camera, and ReVanced
+
+========================================
+SOURCE CHANGES
+========================================
+
+* Added YukiVerse Addons in Settings:
+  - Spoofing & Play Integrity / TrickyStore / Keystore2 hardware attestation & built-in Hide Applist (HMA-OSS v95 parity)
+  - Launcher Blur & Glass engine (Standard Blur, ColorOS Frosted Blur, and Liquid Glass — stock-first OFF by default, Settings UI blur OFF by default)
+  - Dedicated PixelLauncherEnhanced card launching PLEnhanced v2.1.18-yuki (built from latest upstream Mahmud0808/PixelLauncherEnhanced 323007a, rootless/LSPosed-free)
+  - Ported Lunaris AOSP LMOFreeform + Sidebar (adapted to Android 17) under YukiVerse Addons -> Miscellaneous
+  - Added "Compiled by : Yuki" maintainer card under About phone
+* Upgraded PixelOS Updater for Yukiverse OTA feed:
+  - 1DM/IDM 8-connection segmented downloads with per-block CRC32 verification and regional SourceForge fast mirror probing
+  - Hardened Zip64 payload locator, SHA-256 + otacerts verification, and spoofed security-patch downgrade protection (SPL_DOWNGRADE=1)
+* Ported stability improvements from Lunaris: AudioPlaybackProcessTracker (keeps active audio players out of cached app freezer), RunawayDaemonGuard (wificond/NFC watchdog), SharedConnectivity first-boot crash guard, PhoneWindowManager lockNow race fix, immediate scheduled dark theme transitions, and 5G NR ratchet configs
